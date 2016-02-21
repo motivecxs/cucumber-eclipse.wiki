@@ -1,6 +1,3 @@
-# Cucumber-Eclipse
-This [Cucumber-Eclipse Plugin](http://motiveqa.github.io/cucumber-eclipse/) is an extended version of [plugin] (https://github.com/cucumber/cucumber-eclipse) used for [Cucumber](http://cukes.info).
-
 Plugin Version
 ====================================
 - Version: 0.0.11.201602191306
