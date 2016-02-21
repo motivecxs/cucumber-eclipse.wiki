@@ -1,2 +1,2 @@
-Issue List
+Cucumber-Eclipse Plugin Issue List
 ====================================
