@@ -1,8 +1,8 @@
 Plugin Version
 ====================================
 - Version: 0.0.11.201602191306
-- Plugin installation url for Eclipse : http://motiveqa.github.io/cucumber-eclipse/update-site/
-- Please head over to this [Cucumber-Eclipse Plugin Website](http://motiveqa.github.io/cucumber-eclipse/) for more information.
+- Plugin installation url for Eclipse : http://motivecxs.github.io/cucumber-eclipse/update-site/
+- Please head over to this [Cucumber-Eclipse Plugin Website](http://motivecxs.github.io/cucumber-eclipse/) for more information.
 
 Plugin Features
 ====================================
