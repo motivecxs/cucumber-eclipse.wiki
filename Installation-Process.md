@@ -10,6 +10,6 @@
 * Now **Restart** your eclipse.
 
 ## Installation of this cucumber-eclipse plugin
-* To install this plugin from eclipse : Run **Help > Install New Software**, use this URL : http://motiveqa.github.io/cucumber-eclipse/update-site/ in **Work with:** input box, Select the check-box for '**Cucumber Eclipse Plugin**', Select **Next** as per the instruction shown during installation.
+* To install this plugin from eclipse : Run **Help > Install New Software**, use this URL : http://motivecxs.github.io/cucumber-eclipse/update-site/ in **Work with:** input box, Select the check-box for '**Cucumber Eclipse Plugin**', Select **Next** as per the instruction shown during installation.
 * Now **Restart** your Eclipse after completion of instruction.
 * Now cucumber-eclipse plugin is installed successfully in your eclipse.
