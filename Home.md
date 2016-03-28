@@ -6,5 +6,7 @@ This [Cucumber-Eclipse Plugin](http://motivecxs.github.io/cucumber-eclipse/) is 
 * [Plugin Website](http://motivecxs.github.io/cucumber-eclipse/)
 * [Eclipse Update-site](http://motivecxs.github.io/cucumber-eclipse/update-site/)
 
-Feature list in the version available from the update site:
+Latest Features available from the update site:
+* [New Step Definition(java) File Wizard](https://github.com/motivecxs/cucumber-eclipse/wiki/New-Step-Definition(java)-File-Wizard)
+* [Content Assistance For Cucumber Feature File](https://github.com/motivecxs/cucumber-eclipse/wiki/Content-Assistance-For-Cucumber-Feature-File)
 * [Sample Feature Definition Template](https://github.com/motivecxs/cucumber-eclipse/wiki/Sample-Feature-Definition-Template)
