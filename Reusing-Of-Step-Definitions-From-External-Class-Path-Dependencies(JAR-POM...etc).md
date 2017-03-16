@@ -20,7 +20,10 @@
 * MUST Add your ROOT package name of JAR/pom-dependecy (ex. com.motive.bdd.smp/com.motive.bdd/com.motive...etc) into **'Add Root Package Name Of Your Class-Path Dependency(JAR/POM...etc)'** input field of **'Cucumber User Settings'** Preference page.
 * Click on **'Apply > OK'** as below :
 
+![Cucumber User Settings Preference ](https://github.com/motivecxs/cucumber-eclipse/blob/master/Images/ExternalJAR/CucumberUserSettings_Preference.jpg)
+
 * Open any Feature File in which step-definitions need to be reused/imported from external dependency(JAR/POM..etc)
 * Use **'[Ctrl]+[Space]'** keys to activate 'Content Assistance' feature :
 * All Step-definition proposals are populated based on the configured package name of external dependencies(JAR/POM..etc) as below :
 
+![External Step-Definition Proposals](https://github.com/motivecxs/cucumber-eclipse/blob/master/Images/ExternalJAR/StepDefinitions_ContentAssistance.jpg)
