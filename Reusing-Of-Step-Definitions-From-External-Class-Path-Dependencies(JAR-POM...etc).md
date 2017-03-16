@@ -17,7 +17,7 @@
 * MUST Close all the Feature files if already opened in Eclipse Editor.
 * Open **'Cucumber User Settings'** Preference Page from Eclipse :
 * Click on **'Window > Preference > Cucumber > User Settings' :** 
-* MUST Add your ROOT package name of JAR/pom-dependecy (ex. com.motive.bdd.smp/com.motive.bdd/com.motive...etc) into **'Add Root Package Name Of Your Class-Path Dependency(JAR/POM...etc)'** input field of **'Cucumber User Settings'** Preference page.
+* MUST Add your ROOT package name of JAR/pom-dependency (ex. com.motive.bdd.smp/com.motive.bdd/com.motive...etc) into **'Add Root Package Name Of Your Class-Path Dependency(JAR/POM...etc)'** input field of **'Cucumber User Settings'** Preference page.
 * Click on **'Apply > OK'** as below :
 
 ![Cucumber User Settings Preference ](https://github.com/motivecxs/cucumber-eclipse/blob/master/Images/ExternalJAR/CucumberUserSettings_Preference.jpg)
