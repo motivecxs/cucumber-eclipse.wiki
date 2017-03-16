@@ -1,4 +1,4 @@
-## Reusing Step-Definitions From External Class-Path Dependencies(JAR/POM...etc)
+## Reusing Of Step-Definitions From External Class-Path Dependencies(JAR/POM...etc)
 - Release Version : **0.0.16.201703160952**
 
 ### Description :
